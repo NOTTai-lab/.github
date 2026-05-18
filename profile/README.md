@@ -1,136 +1,71 @@
-<img width="3804" height="1288" alt="Untitled(3)" src="https://github.com/user-attachments/assets/9a2f4481-7978-40a0-bb50-935ba9ffec2a" /><div align="center">
-
- <svg width="3804" height="1288" viewBox="0 0 3804 1288" fill="none" xmlns="http://www.w3.org/2000/svg">
-<rect width="3804" height="1288" fill="#0D1117"/>
-<rect width="3804" height="1288" fill="#0D1117"/>
-<g filter="url(#filter0_d_0_1)">
-<path d="M1831.8 402.909V912H1727.4L1524.81 618.179H1521.58V912H1398.53V402.909H1504.42L1704.78 696.233H1709.01V402.909H1831.8ZM2438.68 657.455C2438.68 713.468 2427.91 760.946 2406.36 799.891C2384.82 838.835 2355.65 868.416 2318.86 888.634C2282.24 908.851 2241.14 918.96 2195.57 918.96C2149.83 918.96 2108.65 908.768 2072.02 888.385C2035.4 868.001 2006.32 838.42 1984.77 799.642C1963.39 760.698 1952.71 713.302 1952.71 657.455C1952.71 601.441 1963.39 553.963 1984.77 515.018C2006.32 476.074 2035.4 446.493 2072.02 426.276C2108.65 406.058 2149.83 395.949 2195.57 395.949C2241.14 395.949 2282.24 406.058 2318.86 426.276C2355.65 446.493 2384.82 476.074 2406.36 515.018C2427.91 553.963 2438.68 601.441 2438.68 657.455ZM2312.9 657.455C2312.9 624.311 2308.17 596.304 2298.73 573.435C2289.45 550.565 2276.02 533.248 2258.46 521.482C2241.06 509.715 2220.09 503.832 2195.57 503.832C2171.21 503.832 2150.24 509.715 2132.68 521.482C2115.11 533.248 2101.6 550.565 2092.16 573.435C2082.88 596.304 2078.24 624.311 2078.24 657.455C2078.24 690.598 2082.88 718.605 2092.16 741.474C2101.6 764.344 2115.11 781.661 2132.68 793.428C2150.24 805.194 2171.21 811.077 2195.57 811.077C2220.09 811.077 2241.06 805.194 2258.46 793.428C2276.02 781.661 2289.45 764.344 2298.73 741.474C2308.17 718.605 2312.9 690.598 2312.9 657.455ZM2519.62 502.838V402.909H2949.91V502.838H2795.54V912H2674.24V502.838H2519.62Z" fill="#F53F5E"/>
-<path d="M3013.88 502.838V402.909H3444.17V502.838H3289.8V912H3168.49V502.838H3013.88Z" fill="#F53F5E"/>
-</g>
-<circle cx="656" cy="644" r="104" fill="#F43F5E"/>
-<circle cx="655" cy="642" r="137" fill="#F43F5E" fill-opacity="0.15"/>
-<circle cx="656" cy="644" r="378" stroke="#E8E2DE" stroke-width="32"/>
-<defs>
-<filter id="filter0_d_0_1" x="1374.53" y="395.949" width="2069.64" height="531.011" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
-<feFlood flood-opacity="0" result="BackgroundImageFix"/>
-<feColorMatrix in="SourceAlpha" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hardAlpha"/>
-<feOffset dx="-20" dy="4"/>
-<feGaussianBlur stdDeviation="2"/>
-<feComposite in2="hardAlpha" operator="out"/>
-<feColorMatrix type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0.25 0"/>
-<feBlend mode="normal" in2="BackgroundImageFix" result="effect1_dropShadow_0_1"/>
-<feBlend mode="normal" in="SourceGraphic" in2="effect1_dropShadow_0_1" result="shape"/>
-</filter>
-</defs>
-</svg>
-
-</div>
-
-<div align="center">
-<br/>
-
 <div align="center">
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=DM+Mono&weight=400&size=15&pause=2400&color=8B949E&center=true&vCenter=true&width=950&lines=PRIVATE+AI+MODULES+FOR+E-COMMERCE.;BUILT+ON+OUR+OWN+INFRASTRUCTURE.;DIRECT+DB+%2F+ERP+%2F+CRM+INTEGRATION.;NO+SHARED+INFERENCE+LAYER.;FLAT+PRICING.+CUSTOM+DEPLOYMENT.)](https://git.io/typing-svg)
+<img width="100%" alt="NOTT — Private AI Infrastructure for E-commerce" src="https://github.com/user-attachments/assets/9a2f4481-7978-40a0-bb50-935ba9ffec2a" />
 
+<br/>
+<br/>
+
+**PRIVATE AI INFRASTRUCTURE FOR E-COMMERCE OPERATIONS.**
 
 <br/>
 
-![Own Cluster](https://img.shields.io/badge/OWN_CLUSTER-F53F5E?style=for-the-badge&labelColor=0B0F14&color=F53F5E)
-&nbsp;
-![Private Infrastructure](https://img.shields.io/badge/PRIVATE_INFRASTRUCTURE-F53F5E?style=for-the-badge&labelColor=0B0F14&color=F53F5E)
-&nbsp;
-![Direct Integration](https://img.shields.io/badge/DIRECT_SYSTEM_INTEGRATION-F53F5E?style=for-the-badge&labelColor=0B0F14&color=F53F5E)
+`No Shared Inference Layer` · `Direct System Integration` · `No Per-Token Pricing`
 
 <br/>
 
-![Flat Pricing](https://img.shields.io/badge/FLAT_PRICING-E68A2E?style=for-the-badge&labelColor=0B0F14&color=E68A2E)
-&nbsp;
-![No Token Billing](https://img.shields.io/badge/NO_TOKEN_BILLING-E68A2E?style=for-the-badge&labelColor=0B0F14&color=E68A2E)
-&nbsp;
-![Testing Stage](https://img.shields.io/badge/STATUS-TESTING_STAGE-3DCC80?style=for-the-badge&labelColor=0B0F14&color=3DCC80)
+[![Infrastructure](https://img.shields.io/badge/HOSTING-NOTT_PRIVATE_CLUSTER-0D1117?style=for-the-badge&labelColor=0D1117&color=F53F5E)](https://nottlab.org)
+[![Data](https://img.shields.io/badge/DATA-TENANT_ISOLATION-0D1117?style=for-the-badge&labelColor=0D1117&color=F53F5E)](https://nottlab.org)
+[![Billing](https://img.shields.io/badge/BILLING-NO_TOKEN_PRICING-0D1117?style=for-the-badge&labelColor=0D1117&color=E68A2E)](https://nottlab.org)
+[![Status](https://img.shields.io/badge/STATUS-PRE_LAUNCH-0D1117?style=for-the-badge&labelColor=0D1117&color=3DCC80)](https://nottlab.org)
 
 </div>
 
 ---
 
-<div align="center">
+## ▮ Overview
 
-## ◎ PRIVATE AI SYSTEMS. DIRECTLY INTEGRATED.
+**NOTT** builds custom AI modules for e-commerce businesses that need private infrastructure, direct system integration, and predictable pricing.
 
-### NOTT develops custom AI modules connected directly to your operational infrastructure —  
-### databases, ERP systems, CRM platforms, internal tooling, catalogues, and external business registers.
+The platform connects AI capabilities directly to existing operational systems — databases, ERP platforms, CRM environments, product catalogues, storefronts, and internal tools.
+
+Instead of routing workflows through generic AI wrappers or shared third-party APIs, NOTT runs inference on its own private AI cluster and provides dedicated integration paths for business-specific automation.
 
 <br/>
-
-No generic SaaS wrappers.  
-No shared inference layer.  
-No dependency on external AI gateways.
-
-</div>
 
 ---
 
-<br/>
+## ▮ Core Principles
 
 <table width="100%">
 <tr>
 
-<td width="33%" align="center" valign="top">
+<td width="33%" align="left" valign="top">
 
-<br/>
+### ⬡ Private AI Cluster
 
-## ⬡
+NOTT runs its own AI infrastructure instead of relying on external AI API providers.
 
-### Private AI Cluster
-
-Models operate on NOTT-controlled infrastructure.
-
-No OpenAI routing.  
-No Azure relay.  
-No external inference dependency.
-
-<br/>
+Requests are processed through NOTT-controlled infrastructure, reducing dependency on third-party model gateways, external rate limits, and per-token pricing changes.
 
 </td>
 
-<td width="1" bgcolor="#1B1F24"></td>
+<td width="33%" align="left" valign="top">
 
-<td width="33%" align="center" valign="top">
+### ◈ Direct Integration
 
-<br/>
+AI modules connect to the systems businesses already use.
 
-## ◈
-
-### Flat Infrastructure Pricing
-
-Access is tied to infrastructure capacity — not token consumption.
-
-Predictable pricing.  
-Stable scaling.  
-No usage spikes.
-
-<br/>
+Supported integration targets may include databases, ERP systems, CRM platforms, PIM environments, storefronts, internal dashboards, and scoped APIs.
 
 </td>
 
-<td width="1" bgcolor="#1B1F24"></td>
+<td width="33%" align="left" valign="top">
 
-<td width="33%" align="center" valign="top">
+### ◎ Tenant Isolation
 
-<br/>
+The platform is designed around isolated tenant environments, scoped access, signed session tokens, and private network communication.
 
-## ◎
-
-### Data Isolation
-
-Business data remains inside NOTT infrastructure.
-
-No third-party telemetry.  
-No external logging.  
-No shared processing layer.
-
-<br/>
+The goal is secure AI operation without shared public inference routes.
 
 </td>
 
@@ -139,14 +74,107 @@ No shared processing layer.
 
 <br/>
 
+---
 
+## ▮ System Architecture
 
-## What NOTT builds
+NOTT acts as a controlled intelligence layer between the client’s system of record and the operational endpoints that need AI-assisted output.
 
-NOTT integrates AI directly into operational business infrastructure — product catalogues, customer databases, order systems, ERP environments, and internal tooling.
+```mermaid
+%%{init: {
+  "theme": "base",
+  "themeVariables": {
+    "background": "#0D1117",
+    "fontFamily": "Inter, DM Sans, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont",
+    "fontSize": "14px",
+    "primaryColor": "#111820",
+    "primaryTextColor": "#E6EDF3",
+    "primaryBorderColor": "#30363D",
+    "lineColor": "#6E7681",
+    "secondaryColor": "#161B22",
+    "tertiaryColor": "#0B0F14",
+    "clusterBkg": "#0F141B",
+    "clusterBorder": "#30363D",
+    "edgeLabelBackground": "#0D1117"
+  },
+  "flowchart": {
+    "htmlLabels": true,
+    "curve": "basis",
+    "nodeSpacing": 48,
+    "rankSpacing": 72,
+    "padding": 24
+  }
+}}%%
 
-The goal is not generic automation.  
-The goal is operational acceleration built around the client’s real workflow.
+flowchart LR
+
+    subgraph Client["CLIENT SYSTEMS"]
+        direction TB
+        DB[("Databases")]
+        ERP["ERP / PIM"]
+        CRM["CRM"]
+    end
+
+    subgraph Core["NOTT PRIVATE AI CLUSTER"]
+        direction TB
+        Bridge["Data Connector"]
+        Context["Context Processing Layer"]
+        Model(("AI Module"))
+
+        Bridge <--> Context
+        Context <--> Model
+    end
+
+    subgraph Output["BUSINESS ENDPOINTS"]
+        direction TB
+        Store["Storefront Assistant"]
+        Admin["Tenant Dashboard"]
+        API["Scoped API / Batch Ops"]
+    end
+
+    DB -->|"direct integration"| Bridge
+    ERP -->|"direct integration"| Bridge
+    CRM -->|"direct integration"| Bridge
+
+    Model -->|"answers"| Store
+    Model -->|"control"| Admin
+    Model -->|"automation"| API
+
+    classDef client fill:#121820,stroke:#30363D,stroke-width:1.4px,color:#C9D1D9,rx:6px,ry:6px;
+    classDef nott fill:#111820,stroke:#F53F5E,stroke-width:1.6px,color:#F0F6FC,rx:6px,ry:6px;
+    classDef context fill:#171820,stroke:#E68A2E,stroke-width:1.5px,color:#F0F6FC,rx:6px,ry:6px;
+    classDef model fill:#F53F5E,stroke:#FFD1DA,stroke-width:2px,color:#FFFFFF,font-weight:700;
+    classDef endpoint fill:#121820,stroke:#30363D,stroke-width:1.4px,color:#C9D1D9,rx:6px,ry:6px;
+
+    class DB,ERP,CRM client;
+    class Bridge nott;
+    class Context context;
+    class Model model;
+    class Store,Admin,API endpoint;
+
+    style Client fill:#0F141B,stroke:#30363D,stroke-width:1.4px,color:#8B949E,rx:6px,ry:6px
+    style Core fill:#0D1117,stroke:#F53F5E,stroke-width:2px,color:#F0F6FC,rx:6px,ry:6px
+    style Output fill:#0F141B,stroke:#30363D,stroke-width:1.4px,color:#8B949E,rx:6px,ry:6px
+
+    linkStyle 0 stroke:#F53F5E,stroke-width:1.8px
+    linkStyle 1 stroke:#F53F5E,stroke-width:1.8px
+
+    linkStyle 2 stroke:#6E7681,stroke-width:1.4px
+    linkStyle 3 stroke:#6E7681,stroke-width:1.4px
+    linkStyle 4 stroke:#6E7681,stroke-width:1.4px
+
+    linkStyle 5 stroke:#F53F5E,stroke-width:1.8px
+    linkStyle 6 stroke:#F53F5E,stroke-width:1.8px
+    linkStyle 7 stroke:#F53F5E,stroke-width:1.8px
+```
+
+<br/>
+
+---
+
+## ▮ What NOTT Builds
+
+NOTT develops installable AI modules for e-commerce and operational workflows. Each module is adapted to the client’s stack, data structure, and deployment requirements.
 
 <br/>
 
@@ -155,7 +183,7 @@ The goal is operational acceleration built around the client’s real workflow.
 
 <td width="50%" valign="top">
 
-## ◈ Content Engine
+### ◈ Content Engine
 
 Generate and enrich catalogue data at scale:
 
@@ -166,17 +194,17 @@ Generate and enrich catalogue data at scale:
 - tags
 - structured product content
 
-Built for high-volume e-commerce operations.
+Built for high-volume e-commerce teams that need consistent output without expanding manual content operations.
 
 </td>
 
 <td width="50%" valign="top">
 
-## ◎ Storefront Assistant
+### ◎ Storefront Assistant
 
-Conversational AI connected directly to your live catalogue, pricing, availability, and policies.
+A customer-facing AI assistant connected to business-specific context.
 
-Context-aware responses trained around your business instead of generic model behaviour.
+It can work with catalogue data, policies, product information, and session context to support more relevant storefront interactions.
 
 </td>
 
@@ -186,28 +214,28 @@ Context-aware responses trained around your business instead of generic model be
 
 <td width="50%" valign="top">
 
-## ⬡ Data Connector
+### ⬡ Data Connector
 
-Direct integration layer for:
+A direct integration layer for existing business systems:
 
 - databases
 - ERP systems
 - CRM platforms
+- PIM environments
 - internal services
-- external business registers
+- custom business APIs
 
-No migration required.  
-AI operates where the data already exists.
+No full system migration required. AI operates around the infrastructure already used by the business.
 
 </td>
 
 <td width="50%" valign="top">
 
-## ▣ Admin Control Layer
+### ▣ Tenant Dashboard
 
-Unified operational dashboard for monitoring and managing active AI modules across all integrations.
+A control surface for configuring and managing AI modules.
 
-Observe system activity, configure behaviour, and control deployments in real time.
+Designed for monitoring active modules, managing tenant-level settings, and connecting AI capabilities into operational workflows.
 
 </td>
 
@@ -216,60 +244,57 @@ Observe system activity, configure behaviour, and control deployments in real ti
 
 <br/>
 
-> **Custom development is our core offering.**
-> Every client gets a module built specifically for their stack, their data shape, and their workflow.
-> We don't sell subscriptions to generic tools.
+> **Custom development is the core offering.**  
+> Each implementation is shaped around the client’s infrastructure, access rules, workflow, and automation goals.
 
 <br/>
 
 ---
 
-## Why NOTT
+## ▮ Why NOTT
 
 <br/>
 
 <table width="100%">
 <tr>
 
-<td align="center" width="25%">
+<td align="center" width="25%" valign="top">
 
 ## ∞
 
-**Infrastructure-based usage**
+**Capacity-based usage**
 
-Access tied to deployed capacity —  
-not token counting.
+AI access is tied to deployed infrastructure capacity instead of token-by-token billing.
 
 </td>
 
-<td align="center" width="25%">
+<td align="center" width="25%" valign="top">
 
 ## 0
 
-**External AI gateways**
+**Third-party AI APIs**
 
-Requests stay inside NOTT-controlled infrastructure.
+Requests are not routed through OpenAI, Anthropic, or other external AI API providers.
 
 </td>
 
-<td align="center" width="25%">
+<td align="center" width="25%" valign="top">
 
 ## 1
 
 **Predictable pricing model**
 
-Flat operational cost.  
-No billing spikes from scale.
+Flat pricing reduces billing volatility as usage grows.
 
 </td>
 
-<td align="center" width="25%">
+<td align="center" width="25%" valign="top">
 
 ## 100%
 
-**Custom-built architecture**
+**Workflow-specific modules**
 
-Every module is adapted to the client’s stack, workflow, and data structure.
+Every module is built around the client’s systems, data shape, and business process.
 
 </td>
 
@@ -277,26 +302,113 @@ Every module is adapted to the client’s stack, workflow, and data structure.
 </table>
 
 <br/>
+
 ---
 
-## Contact
+## ▮ Operating Model
 
 <br/>
 
 <table width="100%">
 <tr>
 
-<td align="center" width="33%">
+<td width="33%" valign="top">
+
+### ◎ Private by Design
+
+NOTT is built around private infrastructure, tenant isolation, and controlled access patterns.
+
+The goal is to reduce third-party exposure while keeping AI capabilities available inside real operational workflows.
+
+</td>
+
+<td width="33%" valign="top">
+
+### ⬡ Integrated by Default
+
+AI is connected to existing systems instead of forcing businesses to rebuild their data stack.
+
+The platform is designed to work with databases, ERP systems, CRM tools, storefronts, dashboards, and custom APIs.
+
+</td>
+
+<td width="33%" valign="top">
+
+### ◈ Built for Operations
+
+NOTT is focused on practical e-commerce use cases: support, catalogue enrichment, recommendations, analytics, storefront assistance, and batch automation.
+
+</td>
+
+</tr>
+</table>
+
+<br/>
+
+---
+
+## ▮ Current Stage
+
+<br/>
+
+<table width="100%">
+<tr>
+
+<td align="center" width="33%" valign="top">
+
+## ◎
+
+**Status**
+
+Pre-launch / testing stage
+
+</td>
+
+<td align="center" width="33%" valign="top">
+
+## ⬡
+
+**Focus**
+
+E-commerce operations
+
+</td>
+
+<td align="center" width="33%" valign="top">
+
+## ◈
+
+**Model**
+
+Custom AI module development
+
+</td>
+
+</tr>
+</table>
+
+<br/>
+
+---
+
+## ▮ Contact
+
+<br/>
+
+<table width="100%">
+<tr>
+
+<td align="center" width="33%" valign="top">
 
 ## ◎ Website
 
 ### [nottlab.org](https://nottlab.org/)
 
-Private AI infrastructure for e-commerce systems.
+Private AI infrastructure for e-commerce operations.
 
 </td>
 
-<td align="center" width="33%">
+<td align="center" width="33%" valign="top">
 
 ## ◈ Email
 
@@ -306,7 +418,7 @@ Business inquiries, partnerships, and custom integrations.
 
 </td>
 
-<td align="center" width="33%">
+<td align="center" width="33%" valign="top">
 
 ## ⬡ Phone
 
@@ -325,12 +437,10 @@ Direct communication for operational and integration discussions.
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=F53F5E&height=90&section=footer" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=F53F5E&height=90&section=footer" width="100%" alt="Footer wave" />
 
 <br/>
 
-`PRE-LAUNCH · 2025 · PRIVATE AI INFRASTRUCTURE`
-
-</div>
+`PRE-LAUNCH · PRIVATE AI INFRASTRUCTURE · E-COMMERCE OPERATIONS`
 
 </div>
