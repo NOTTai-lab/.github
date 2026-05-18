@@ -29,17 +29,26 @@
 <div align="center">
 <br/>
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=DM+Mono&size=16&pause=3000&color=888880&center=true&vCenter=true&width=900&lines=AI+modules+for+e-commerce+%E2%80%94+built+on+our+own+cluster%2C+priced+flat%2C+private+by+design.)](https://git.io/typing-svg)
+<div align="center">
+
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=DM+Mono&weight=400&size=15&pause=2400&color=8B949E&center=true&vCenter=true&width=950&lines=PRIVATE+AI+MODULES+FOR+E-COMMERCE.;BUILT+ON+OUR+OWN+INFRASTRUCTURE.;DIRECT+DB+%2F+ERP+%2F+CRM+INTEGRATION.;NO+SHARED+INFERENCE+LAYER.;FLAT+PRICING.+CUSTOM+DEPLOYMENT.)](https://git.io/typing-svg)
+
 
 <br/>
 
-![](https://img.shields.io/badge/Own%20AI%20Cluster-FF8C00?style=for-the-badge&labelColor=0F0F12&color=FF8C00)
+![Own Cluster](https://img.shields.io/badge/OWN_CLUSTER-F53F5E?style=for-the-badge&labelColor=0B0F14&color=F53F5E)
 &nbsp;
-![](https://img.shields.io/badge/Static%20Pricing-FF8C00?style=for-the-badge&labelColor=0F0F12&color=FF8C00)
+![Private Infrastructure](https://img.shields.io/badge/PRIVATE_INFRASTRUCTURE-F53F5E?style=for-the-badge&labelColor=0B0F14&color=F53F5E)
 &nbsp;
-![](https://img.shields.io/badge/Full%20Data%20Privacy-FF8C00?style=for-the-badge&labelColor=0F0F12&color=FF8C00)
+![Direct Integration](https://img.shields.io/badge/DIRECT_SYSTEM_INTEGRATION-F53F5E?style=for-the-badge&labelColor=0B0F14&color=F53F5E)
+
+<br/>
+
+![Flat Pricing](https://img.shields.io/badge/FLAT_PRICING-E68A2E?style=for-the-badge&labelColor=0B0F14&color=E68A2E)
 &nbsp;
-![](https://img.shields.io/badge/Status-Testing%20Stage-3DCC80?style=for-the-badge&labelColor=0F0F12&color=3DCC80)
+![No Token Billing](https://img.shields.io/badge/NO_TOKEN_BILLING-E68A2E?style=for-the-badge&labelColor=0B0F14&color=E68A2E)
+&nbsp;
+![Testing Stage](https://img.shields.io/badge/STATUS-TESTING_STAGE-3DCC80?style=for-the-badge&labelColor=0B0F14&color=3DCC80)
 
 </div>
 
@@ -47,9 +56,16 @@
 
 <div align="center">
 
-## 🔶 &nbsp; Custom. Individual. Integrated.
+## ◎ PRIVATE AI SYSTEMS. DIRECTLY INTEGRATED.
 
-### We build AI modules that connect directly to your outer systems —<br/>your database, ERP, CRM, or any external register.<br/>No generic plugins. No shared infrastructure. No Big Tech middlemen.
+### NOTT develops custom AI modules connected directly to your operational infrastructure —  
+### databases, ERP systems, CRM platforms, internal tooling, catalogues, and external business registers.
+
+<br/>
+
+No generic SaaS wrappers.  
+No shared inference layer.  
+No dependency on external AI gateways.
 
 </div>
 
@@ -59,90 +75,142 @@
 
 <table width="100%">
 <tr>
+
 <td width="33%" align="center" valign="top">
 
 <br/>
 
-**⬡**
+## ⬡
 
-### Own AI Cluster
+### Private AI Cluster
 
-Models run on our own infrastructure.
-No routing through OpenAI, Azure, or Google.
-Your requests never touch Big Tech servers.
+Models operate on NOTT-controlled infrastructure.
+
+No OpenAI routing.  
+No Azure relay.  
+No external inference dependency.
 
 <br/>
 
 </td>
-<td width="1" bgcolor="#222228"></td>
+
+<td width="1" bgcolor="#1B1F24"></td>
+
 <td width="33%" align="center" valign="top">
 
 <br/>
 
-**◈**
+## ◈
 
-### Static Pricing
+### Flat Infrastructure Pricing
 
-Buy access to a model port — use it without counting tokens or watching invoices spike. One price. Unlimited usage within port limits.
+Access is tied to infrastructure capacity — not token consumption.
+
+Predictable pricing.  
+Stable scaling.  
+No usage spikes.
 
 <br/>
 
 </td>
-<td width="1" bgcolor="#222228"></td>
+
+<td width="1" bgcolor="#1B1F24"></td>
+
 <td width="33%" align="center" valign="top">
 
 <br/>
 
-**◎**
+## ◎
 
-### Full Data Privacy
+### Data Isolation
 
-Client data never leaves NOTT infrastructure. No third-party logs. No telemetry. Promise-backed by architecture.
+Business data remains inside NOTT infrastructure.
+
+No third-party telemetry.  
+No external logging.  
+No shared processing layer.
 
 <br/>
 
 </td>
+
 </tr>
 </table>
 
 <br/>
 
----
 
-## What we build
 
-NOTT connects AI directly to your existing data — product catalogues, customer records, order history — and puts intelligent tooling in the hands of e-commerce operators.
+## What NOTT builds
+
+NOTT integrates AI directly into operational business infrastructure — product catalogues, customer databases, order systems, ERP environments, and internal tooling.
+
+The goal is not generic automation.  
+The goal is operational acceleration built around the client’s real workflow.
 
 <br/>
 
 <table width="100%">
 <tr>
+
 <td width="50%" valign="top">
 
-### 📄 &nbsp;Content Generator
-Upload an Excel sheet — AI outputs product descriptions, categories, tags, and SEO metadata at scale. Hours of copywriting work reduced to minutes.
+## ◈ Content Engine
+
+Generate and enrich catalogue data at scale:
+
+- product descriptions
+- SEO metadata
+- categories
+- attributes
+- tags
+- structured product content
+
+Built for high-volume e-commerce operations.
 
 </td>
+
 <td width="50%" valign="top">
 
-### 🤖 &nbsp;Storefront Assistant
-Conversational AI embedded directly on your shop, trained on your specific catalogue, pricing, and policies. Always available, always on-brand.
+## ◎ Storefront Assistant
+
+Conversational AI connected directly to your live catalogue, pricing, availability, and policies.
+
+Context-aware responses trained around your business instead of generic model behaviour.
 
 </td>
+
 </tr>
+
 <tr>
+
 <td width="50%" valign="top">
 
-### 🔗 &nbsp;Data Connector
-Hooks into your existing DB, ERP, CRM, or any external register — zero migration required. AI reads and writes where your data already lives.
+## ⬡ Data Connector
+
+Direct integration layer for:
+
+- databases
+- ERP systems
+- CRM platforms
+- internal services
+- external business registers
+
+No migration required.  
+AI operates where the data already exists.
 
 </td>
+
 <td width="50%" valign="top">
 
-### 🖥 &nbsp;Admin Monitor
-Unified dashboard to configure, observe, and control every active AI module across all your integrations — in real time.
+## ▣ Admin Control Layer
+
+Unified operational dashboard for monitoring and managing active AI modules across all integrations.
+
+Observe system activity, configure behaviour, and control deployments in real time.
 
 </td>
+
 </tr>
 </table>
 
@@ -162,81 +230,107 @@ Unified dashboard to configure, observe, and control every active AI module acro
 
 <table width="100%">
 <tr>
+
 <td align="center" width="25%">
 
-### ∞
-**Unlimited usage**
-per model port
+## ∞
+
+**Infrastructure-based usage**
+
+Access tied to deployed capacity —  
+not token counting.
 
 </td>
+
 <td align="center" width="25%">
 
-### 0
-**Third-party servers**
-involved in your requests
+## 0
+
+**External AI gateways**
+
+Requests stay inside NOTT-controlled infrastructure.
 
 </td>
+
 <td align="center" width="25%">
 
-### 1
-**Flat monthly price**
-no per-token surprises
+## 1
+
+**Predictable pricing model**
+
+Flat operational cost.  
+No billing spikes from scale.
 
 </td>
+
 <td align="center" width="25%">
 
-### 100%
-**Custom-built**
-for your specific systems
+## 100%
+
+**Custom-built architecture**
+
+Every module is adapted to the client’s stack, workflow, and data structure.
 
 </td>
+
 </tr>
 </table>
 
 <br/>
-
 ---
 
-## Get in touch
+## Contact
 
 <br/>
 
 <table width="100%">
 <tr>
-<td align="center">
-<img width="300" height="1" src="https://raw.githubusercontent.com/YOUR_ORG/.github/main/assets/logo.png" style="opacity:0"/>
 
-🌐 &nbsp;**Website**
-<br/>
-[https://nottlab.org/](#)
+<td align="center" width="33%">
 
-</td>
-<td align="center">
-<img width="300" height="1" src="https://raw.githubusercontent.com/YOUR_ORG/.github/main/assets/logo.png" style="opacity:0"/>
+## ◎ Website
 
-✉️ &nbsp;**Email**
-<br/>
-nott.ai.lab@gmail.com
+### [nottlab.org](https://nottlab.org/)
+
+Private AI infrastructure for e-commerce systems.
 
 </td>
-<td align="center">
-<img width="300" height="1" src="https://raw.githubusercontent.com/YOUR_ORG/.github/main/assets/logo.png" style="opacity:0"/>
 
-📞 &nbsp;**Phone**
-<br/>
-+48 889 094 033
+<td align="center" width="33%">
+
+## ◈ Email
+
+### nott.ai.lab@gmail.com
+
+Business inquiries, partnerships, and custom integrations.
 
 </td>
+
+<td align="center" width="33%">
+
+## ⬡ Phone
+
+### +48 889 094 033
+
+Direct communication for operational and integration discussions.
+
+</td>
+
 </tr>
 </table>
+
 <br/>
 
 ---
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=FF8C00&height=100&section=footer" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=F53F5E&height=90&section=footer" width="100%"/>
 
-*Pre-launch · 2025 · Built on our own infrastructure*
+<br/>
+
+`PRE-LAUNCH · 2025 · PRIVATE AI INFRASTRUCTURE`
+
+</div>
 
 </div>
