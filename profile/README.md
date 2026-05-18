@@ -1,6 +1,28 @@
-<div align="center">
+<img width="3804" height="1288" alt="Untitled(3)" src="https://github.com/user-attachments/assets/9a2f4481-7978-40a0-bb50-935ba9ffec2a" /><div align="center">
 
-<img src="../assets/замени_цетаа_следующим_образом_текст_ff8c00_лин.png" width="300"/>
+ <svg width="3804" height="1288" viewBox="0 0 3804 1288" fill="none" xmlns="http://www.w3.org/2000/svg">
+<rect width="3804" height="1288" fill="#0D1117"/>
+<rect width="3804" height="1288" fill="#0D1117"/>
+<g filter="url(#filter0_d_0_1)">
+<path d="M1831.8 402.909V912H1727.4L1524.81 618.179H1521.58V912H1398.53V402.909H1504.42L1704.78 696.233H1709.01V402.909H1831.8ZM2438.68 657.455C2438.68 713.468 2427.91 760.946 2406.36 799.891C2384.82 838.835 2355.65 868.416 2318.86 888.634C2282.24 908.851 2241.14 918.96 2195.57 918.96C2149.83 918.96 2108.65 908.768 2072.02 888.385C2035.4 868.001 2006.32 838.42 1984.77 799.642C1963.39 760.698 1952.71 713.302 1952.71 657.455C1952.71 601.441 1963.39 553.963 1984.77 515.018C2006.32 476.074 2035.4 446.493 2072.02 426.276C2108.65 406.058 2149.83 395.949 2195.57 395.949C2241.14 395.949 2282.24 406.058 2318.86 426.276C2355.65 446.493 2384.82 476.074 2406.36 515.018C2427.91 553.963 2438.68 601.441 2438.68 657.455ZM2312.9 657.455C2312.9 624.311 2308.17 596.304 2298.73 573.435C2289.45 550.565 2276.02 533.248 2258.46 521.482C2241.06 509.715 2220.09 503.832 2195.57 503.832C2171.21 503.832 2150.24 509.715 2132.68 521.482C2115.11 533.248 2101.6 550.565 2092.16 573.435C2082.88 596.304 2078.24 624.311 2078.24 657.455C2078.24 690.598 2082.88 718.605 2092.16 741.474C2101.6 764.344 2115.11 781.661 2132.68 793.428C2150.24 805.194 2171.21 811.077 2195.57 811.077C2220.09 811.077 2241.06 805.194 2258.46 793.428C2276.02 781.661 2289.45 764.344 2298.73 741.474C2308.17 718.605 2312.9 690.598 2312.9 657.455ZM2519.62 502.838V402.909H2949.91V502.838H2795.54V912H2674.24V502.838H2519.62Z" fill="#F53F5E"/>
+<path d="M3013.88 502.838V402.909H3444.17V502.838H3289.8V912H3168.49V502.838H3013.88Z" fill="#F53F5E"/>
+</g>
+<circle cx="656" cy="644" r="104" fill="#F43F5E"/>
+<circle cx="655" cy="642" r="137" fill="#F43F5E" fill-opacity="0.15"/>
+<circle cx="656" cy="644" r="378" stroke="#E8E2DE" stroke-width="32"/>
+<defs>
+<filter id="filter0_d_0_1" x="1374.53" y="395.949" width="2069.64" height="531.011" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feFlood flood-opacity="0" result="BackgroundImageFix"/>
+<feColorMatrix in="SourceAlpha" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hardAlpha"/>
+<feOffset dx="-20" dy="4"/>
+<feGaussianBlur stdDeviation="2"/>
+<feComposite in2="hardAlpha" operator="out"/>
+<feColorMatrix type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0.25 0"/>
+<feBlend mode="normal" in2="BackgroundImageFix" result="effect1_dropShadow_0_1"/>
+<feBlend mode="normal" in="SourceGraphic" in2="effect1_dropShadow_0_1" result="shape"/>
+</filter>
+</defs>
+</svg>
 
 </div>
 
