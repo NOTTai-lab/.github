@@ -1,446 +1,54 @@
-<div align="center">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github.com/NOTTai-lab/.github/raw/main/profile/hero-dark.png">
+  <img alt="NOTT. Name the problem, we build the module." src="https://github.com/NOTTai-lab/.github/raw/main/profile/hero-light.png" width="100%">
+</picture>
 
-<img width="100%" alt="NOTT — Private AI Infrastructure for E-commerce" src="https://github.com/user-attachments/assets/9a2f4481-7978-40a0-bb50-935ba9ffec2a" />
+Tell us the work that eats your team’s time. We turn it into an AI module, connect it to your database, ERP or CRM, and run it on our own infrastructure, never through public model APIs.
 
-<br/>
-<br/>
+<a href="https://nottlab.org/#contact"><img src="https://github.com/NOTTai-lab/.github/raw/main/profile/btn-describe.png" height="44" alt="Describe your problem"></a>
 
-**PRIVATE AI INFRASTRUCTURE FOR E-COMMERCE OPERATIONS.**
+<br>
 
-<br/>
+### Ready modules
 
-`No Shared Inference Layer` · `Direct System Integration` · `No Per-Token Pricing`
+###### Search & AI visibility
 
-<br/>
+<p><picture><source media="(prefers-color-scheme: dark)" srcset="https://github.com/NOTTai-lab/.github/raw/main/profile/list/seo-intelligence-dark.png"><img align="left" src="https://github.com/NOTTai-lab/.github/raw/main/profile/list/seo-intelligence-light.png" width="52" height="76" alt=""></picture><b>SEO Intelligence</b><br>Crawls the store and ranks the technical SEO fixes that matter most.<br clear="left"></p>
 
-[![Infrastructure](https://img.shields.io/badge/HOSTING-NOTT_PRIVATE_CLUSTER-0D1117?style=for-the-badge&labelColor=0D1117&color=F53F5E)](https://nottlab.org)
-[![Data](https://img.shields.io/badge/DATA-TENANT_ISOLATION-0D1117?style=for-the-badge&labelColor=0D1117&color=F53F5E)](https://nottlab.org)
-[![Billing](https://img.shields.io/badge/BILLING-NO_TOKEN_PRICING-0D1117?style=for-the-badge&labelColor=0D1117&color=E68A2E)](https://nottlab.org)
-[![Status](https://img.shields.io/badge/STATUS-PRE_LAUNCH-0D1117?style=for-the-badge&labelColor=0D1117&color=3DCC80)](https://nottlab.org)
+<p><picture><source media="(prefers-color-scheme: dark)" srcset="https://github.com/NOTTai-lab/.github/raw/main/profile/list/geo-intelligence-dark.png"><img align="left" src="https://github.com/NOTTai-lab/.github/raw/main/profile/list/geo-intelligence-light.png" width="52" height="76" alt=""></picture><b>GEO Intelligence</b><br>Shows what keeps ChatGPT and Perplexity from citing the store, and how to fix it.<br clear="left"></p>
 
-</div>
+<p><picture><source media="(prefers-color-scheme: dark)" srcset="https://github.com/NOTTai-lab/.github/raw/main/profile/list/schema-intelligence-dark.png"><img align="left" src="https://github.com/NOTTai-lab/.github/raw/main/profile/list/schema-intelligence-light.png" width="52" height="76" alt=""></picture><b>Schema Intelligence</b><br>Checks the structured data search engines and AI answers read on every page.<br clear="left"></p>
 
----
+###### Catalog & prices
 
-## ▮ Overview
+<p><picture><source media="(prefers-color-scheme: dark)" srcset="https://github.com/NOTTai-lab/.github/raw/main/profile/list/feed-guard-dark.png"><img align="left" src="https://github.com/NOTTai-lab/.github/raw/main/profile/list/feed-guard-light.png" width="52" height="76" alt=""></picture><b>Feed Guard</b><br>Checks every feed item against its page and flags price, stock and link drift.<br clear="left"></p>
 
-**NOTT** builds custom AI modules for e-commerce businesses that need private infrastructure, direct system integration, and predictable pricing.
+<p><picture><source media="(prefers-color-scheme: dark)" srcset="https://github.com/NOTTai-lab/.github/raw/main/profile/list/price-radar-dark.png"><img align="left" src="https://github.com/NOTTai-lab/.github/raw/main/profile/list/price-radar-light.png" width="52" height="76" alt=""></picture><b>Price Radar</b><br>Compares your prices with up to five competitors every night.<br clear="left"></p>
 
-The platform connects AI capabilities directly to existing operational systems — databases, ERP platforms, CRM environments, product catalogues, storefronts, and internal tools.
+<p><picture><source media="(prefers-color-scheme: dark)" srcset="https://github.com/NOTTai-lab/.github/raw/main/profile/list/price-sync-dbi-dark.png"><img align="left" src="https://github.com/NOTTai-lab/.github/raw/main/profile/list/price-sync-dbi-light.png" width="52" height="76" alt=""></picture><b>Price Sync</b><br>Turns supplier price lists into price changes your team approves.<br clear="left"></p>
 
-Instead of routing workflows through generic AI wrappers or shared third-party APIs, NOTT runs inference on its own private AI cluster and provides dedicated integration paths for business-specific automation.
+<p><picture><source media="(prefers-color-scheme: dark)" srcset="https://github.com/NOTTai-lab/.github/raw/main/profile/list/best-source-dark.png"><img align="left" src="https://github.com/NOTTai-lab/.github/raw/main/profile/list/best-source-light.png" width="52" height="76" alt=""></picture><b>Best Source</b><br>Splits each order across your wholesalers at the lowest total, every condition counted.<br clear="left"></p>
 
-<br/>
+###### Store safety
 
----
+<p><picture><source media="(prefers-color-scheme: dark)" srcset="https://github.com/NOTTai-lab/.github/raw/main/profile/list/site-integrity-dark.png"><img align="left" src="https://github.com/NOTTai-lab/.github/raw/main/profile/list/site-integrity-light.png" width="52" height="76" alt=""></picture><b>Site Integrity</b><br>Watches the scripts on checkout pages and flags the ones that aren’t yours.<br clear="left"></p>
 
-## ▮ Core Principles
+<p><picture><source media="(prefers-color-scheme: dark)" srcset="https://github.com/NOTTai-lab/.github/raw/main/profile/list/storefront-risk-intelligence-dark.png"><img align="left" src="https://github.com/NOTTai-lab/.github/raw/main/profile/list/storefront-risk-intelligence-light.png" width="52" height="76" alt=""></picture><b>Storefront Risk Intelligence</b><br>Finds the accessibility and trust gaps that cost a store orders.<br clear="left"></p>
 
-<table width="100%">
-<tr>
+<p><picture><source media="(prefers-color-scheme: dark)" srcset="https://github.com/NOTTai-lab/.github/raw/main/profile/list/domain-brand-dark.png"><img align="left" src="https://github.com/NOTTai-lab/.github/raw/main/profile/list/domain-brand-light.png" width="52" height="76" alt=""></picture><b>Domain & Brand</b><br>Watches domain renewal, certificate, email authentication and look-alike domains.<br clear="left"></p>
 
-<td width="33%" align="left" valign="top">
+Order a ready or custom module, and the analytics pack comes free: SEO Intelligence, GEO Intelligence, Schema Intelligence, Site Integrity and Storefront Risk Intelligence.
 
-### ⬡ Private AI Cluster
+<br>
 
-NOTT runs its own AI infrastructure instead of relying on external AI API providers.
+### How it works
 
-Requests are processed through NOTT-controlled infrastructure, reducing dependency on third-party model gateways, external rate limits, and per-token pricing changes.
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="https://github.com/NOTTai-lab/.github/raw/main/profile/night-shift-dark.png"><img alt="" src="https://github.com/NOTTai-lab/.github/raw/main/profile/night-shift-light.png" width="160"></picture></p>
 
-</td>
+They work overnight, you sign off in the morning. One night in a store, step by step, is on [nottlab.org](https://nottlab.org/#night-shift).
 
-<td width="33%" align="left" valign="top">
+<br>
 
-### ◈ Direct Integration
+### Contact
 
-AI modules connect to the systems businesses already use.
-
-Supported integration targets may include databases, ERP systems, CRM platforms, PIM environments, storefronts, internal dashboards, and scoped APIs.
-
-</td>
-
-<td width="33%" align="left" valign="top">
-
-### ◎ Tenant Isolation
-
-The platform is designed around isolated tenant environments, scoped access, signed session tokens, and private network communication.
-
-The goal is secure AI operation without shared public inference routes.
-
-</td>
-
-</tr>
-</table>
-
-<br/>
-
----
-
-## ▮ System Architecture
-
-NOTT acts as a controlled intelligence layer between the client’s system of record and the operational endpoints that need AI-assisted output.
-
-```mermaid
-%%{init: {
-  "theme": "base",
-  "themeVariables": {
-    "background": "#0D1117",
-    "fontFamily": "Inter, DM Sans, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont",
-    "fontSize": "14px",
-    "primaryColor": "#111820",
-    "primaryTextColor": "#E6EDF3",
-    "primaryBorderColor": "#30363D",
-    "lineColor": "#6E7681",
-    "secondaryColor": "#161B22",
-    "tertiaryColor": "#0B0F14",
-    "clusterBkg": "#0F141B",
-    "clusterBorder": "#30363D",
-    "edgeLabelBackground": "#0D1117"
-  },
-  "flowchart": {
-    "htmlLabels": true,
-    "curve": "basis",
-    "nodeSpacing": 48,
-    "rankSpacing": 72,
-    "padding": 24
-  }
-}}%%
-
-flowchart LR
-
-    subgraph Client["CLIENT SYSTEMS"]
-        direction TB
-        DB[("Databases")]
-        ERP["ERP / PIM"]
-        CRM["CRM"]
-    end
-
-    subgraph Core["NOTT PRIVATE AI CLUSTER"]
-        direction TB
-        Bridge["Data Connector"]
-        Context["Context Processing Layer"]
-        Model(("AI Module"))
-
-        Bridge <--> Context
-        Context <--> Model
-    end
-
-    subgraph Output["BUSINESS ENDPOINTS"]
-        direction TB
-        Store["Storefront Assistant"]
-        Admin["Tenant Dashboard"]
-        API["Scoped API / Batch Ops"]
-    end
-
-    DB -->|"direct integration"| Bridge
-    ERP -->|"direct integration"| Bridge
-    CRM -->|"direct integration"| Bridge
-
-    Model -->|"answers"| Store
-    Model -->|"control"| Admin
-    Model -->|"automation"| API
-
-    classDef client fill:#121820,stroke:#30363D,stroke-width:1.4px,color:#C9D1D9,rx:6px,ry:6px;
-    classDef nott fill:#111820,stroke:#F53F5E,stroke-width:1.6px,color:#F0F6FC,rx:6px,ry:6px;
-    classDef context fill:#171820,stroke:#E68A2E,stroke-width:1.5px,color:#F0F6FC,rx:6px,ry:6px;
-    classDef model fill:#F53F5E,stroke:#FFD1DA,stroke-width:2px,color:#FFFFFF,font-weight:700;
-    classDef endpoint fill:#121820,stroke:#30363D,stroke-width:1.4px,color:#C9D1D9,rx:6px,ry:6px;
-
-    class DB,ERP,CRM client;
-    class Bridge nott;
-    class Context context;
-    class Model model;
-    class Store,Admin,API endpoint;
-
-    style Client fill:#0F141B,stroke:#30363D,stroke-width:1.4px,color:#8B949E,rx:6px,ry:6px
-    style Core fill:#0D1117,stroke:#F53F5E,stroke-width:2px,color:#F0F6FC,rx:6px,ry:6px
-    style Output fill:#0F141B,stroke:#30363D,stroke-width:1.4px,color:#8B949E,rx:6px,ry:6px
-
-    linkStyle 0 stroke:#F53F5E,stroke-width:1.8px
-    linkStyle 1 stroke:#F53F5E,stroke-width:1.8px
-
-    linkStyle 2 stroke:#6E7681,stroke-width:1.4px
-    linkStyle 3 stroke:#6E7681,stroke-width:1.4px
-    linkStyle 4 stroke:#6E7681,stroke-width:1.4px
-
-    linkStyle 5 stroke:#F53F5E,stroke-width:1.8px
-    linkStyle 6 stroke:#F53F5E,stroke-width:1.8px
-    linkStyle 7 stroke:#F53F5E,stroke-width:1.8px
-```
-
-<br/>
-
----
-
-## ▮ What NOTT Builds
-
-NOTT develops installable AI modules for e-commerce and operational workflows. Each module is adapted to the client’s stack, data structure, and deployment requirements.
-
-<br/>
-
-<table width="100%">
-<tr>
-
-<td width="50%" valign="top">
-
-### ◈ Content Engine
-
-Generate and enrich catalogue data at scale:
-
-- product descriptions
-- SEO metadata
-- categories
-- attributes
-- tags
-- structured product content
-
-Built for high-volume e-commerce teams that need consistent output without expanding manual content operations.
-
-</td>
-
-<td width="50%" valign="top">
-
-### ◎ Storefront Assistant
-
-A customer-facing AI assistant connected to business-specific context.
-
-It can work with catalogue data, policies, product information, and session context to support more relevant storefront interactions.
-
-</td>
-
-</tr>
-
-<tr>
-
-<td width="50%" valign="top">
-
-### ⬡ Data Connector
-
-A direct integration layer for existing business systems:
-
-- databases
-- ERP systems
-- CRM platforms
-- PIM environments
-- internal services
-- custom business APIs
-
-No full system migration required. AI operates around the infrastructure already used by the business.
-
-</td>
-
-<td width="50%" valign="top">
-
-### ▣ Tenant Dashboard
-
-A control surface for configuring and managing AI modules.
-
-Designed for monitoring active modules, managing tenant-level settings, and connecting AI capabilities into operational workflows.
-
-</td>
-
-</tr>
-</table>
-
-<br/>
-
-> **Custom development is the core offering.**  
-> Each implementation is shaped around the client’s infrastructure, access rules, workflow, and automation goals.
-
-<br/>
-
----
-
-## ▮ Why NOTT
-
-<br/>
-
-<table width="100%">
-<tr>
-
-<td align="center" width="25%" valign="top">
-
-## ∞
-
-**Capacity-based usage**
-
-AI access is tied to deployed infrastructure capacity instead of token-by-token billing.
-
-</td>
-
-<td align="center" width="25%" valign="top">
-
-## 0
-
-**Third-party AI APIs**
-
-Requests are not routed through OpenAI, Anthropic, or other external AI API providers.
-
-</td>
-
-<td align="center" width="25%" valign="top">
-
-## 1
-
-**Predictable pricing model**
-
-Flat pricing reduces billing volatility as usage grows.
-
-</td>
-
-<td align="center" width="25%" valign="top">
-
-## 100%
-
-**Workflow-specific modules**
-
-Every module is built around the client’s systems, data shape, and business process.
-
-</td>
-
-</tr>
-</table>
-
-<br/>
-
----
-
-## ▮ Operating Model
-
-<br/>
-
-<table width="100%">
-<tr>
-
-<td width="33%" valign="top">
-
-### ◎ Private by Design
-
-NOTT is built around private infrastructure, tenant isolation, and controlled access patterns.
-
-The goal is to reduce third-party exposure while keeping AI capabilities available inside real operational workflows.
-
-</td>
-
-<td width="33%" valign="top">
-
-### ⬡ Integrated by Default
-
-AI is connected to existing systems instead of forcing businesses to rebuild their data stack.
-
-The platform is designed to work with databases, ERP systems, CRM tools, storefronts, dashboards, and custom APIs.
-
-</td>
-
-<td width="33%" valign="top">
-
-### ◈ Built for Operations
-
-NOTT is focused on practical e-commerce use cases: support, catalogue enrichment, recommendations, analytics, storefront assistance, and batch automation.
-
-</td>
-
-</tr>
-</table>
-
-<br/>
-
----
-
-## ▮ Current Stage
-
-<br/>
-
-<table width="100%">
-<tr>
-
-<td align="center" width="33%" valign="top">
-
-## ◎
-
-**Status**
-
-Pre-launch / testing stage
-
-</td>
-
-<td align="center" width="33%" valign="top">
-
-## ⬡
-
-**Focus**
-
-E-commerce operations
-
-</td>
-
-<td align="center" width="33%" valign="top">
-
-## ◈
-
-**Model**
-
-Custom AI module development
-
-</td>
-
-</tr>
-</table>
-
-<br/>
-
----
-
-## ▮ Contact
-
-<br/>
-
-<table width="100%">
-<tr>
-
-<td align="center" width="33%" valign="top">
-
-## ◎ Website
-
-### [nottlab.org](https://nottlab.org/)
-
-Private AI infrastructure for e-commerce operations.
-
-</td>
-
-<td align="center" width="33%" valign="top">
-
-## ◈ Email
-
-### nott.ai.lab@gmail.com
-
-Business inquiries, partnerships, and custom integrations.
-
-</td>
-
-<td align="center" width="33%" valign="top">
-
-## ⬡ Phone
-
-### +48 889 094 033
-
-Direct communication for operational and integration discussions.
-
-</td>
-
-</tr>
-</table>
-
-<br/>
-
----
-
-<div align="center">
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=F53F5E&height=90&section=footer" width="100%" alt="Footer wave" />
-
-<br/>
-
-`PRE-LAUNCH · PRIVATE AI INFRASTRUCTURE · E-COMMERCE OPERATIONS`
-
-</div>
+[nottlab.org](https://nottlab.org) &nbsp;·&nbsp; nott.ai.lab@gmail.com
