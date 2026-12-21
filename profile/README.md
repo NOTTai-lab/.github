@@ -51,7 +51,7 @@ They work overnight, you sign off in the morning. One night in a store, step by 
 
 ### Open source
 
-[NOTT theme](https://github.com/nott-theme/nott): Nótt and Dagr, a dark and a light colour theme for editors, terminals and Telegram.
+[NOTT theme](https://github.com/nott-theme/nott): Nótt, Rökkr and Dagr, a dark, a graphite and a light colour theme for editors, terminals and Telegram, with wallpapers.
 
 <br>
 
